@@ -9,7 +9,6 @@ Artificial intelligence and cyber-physical systems (CPS) are two of the key tech
 
 ## Semantic Digital Twins for Retail Logistics
 
-
 As digitization advances, stationary retail is increasingly enabled to
 develop novel retail services aiming at enhancing efficiency of business processes
 ranging from in-store logistics to customer shopping experiences. In contrast to
