@@ -1,3 +1,42 @@
+## Explainable AI for Cyber-Physical Systems: Issues and Challenges
+
+https://www.researchgate.net/publication/380285633_Explainable_AI_for_Cyber-Physical_Systems_Issues_and_Challenges
+
+Artificial intelligence and cyber-physical systems (CPS) are two of the key technologies of the future that are enabling major global shifts. However, most of the current implementations of AI in CPS are not explainable, which creates serious problems in ethical, legal, regulatory, and other domains. Therefore, it is necessary for explainable artificial intelligence (XAI) to be integrated with cyber-physical systems to meet the vital needs for control, fairness, accountability, safety, cyber-resilience, and cybersecurity. The goal of this review is to demonstrate the need, benefits, challenges, and implementation of XAI for CPS. We review the existing literature about XAI and CPS, discuss the current state of the art, examine applications in different domains, and make recommendations for future research directions. To the best of our knowledge, this is the first peer-reviewed academic article to provide a comprehensive review of general XAI for CPS. We also contribute new research ideas including development of multisensory explanations and outputs for these systems, application of XAI to CPS to decrease occupational burnout and increase employee engagement, and enumeration of the multidisciplinary goals and benefits of XAI as applied to cyber-physical systems.
+
+----
+
+
+##Semantic Digital Twins for Retail Logistics
+
+
+As digitization advances, stationary retail is increasingly enabled to
+develop novel retail services aiming at enhancing efficiency of business processes
+ranging from in-store logistics to customer shopping experiences. In contrast to
+online stores, stationary retail digitization demands for an integration of various
+data like location information, product information, or semantic information in
+order to offer services such as customer shopping assistance, product placement
+recommendations, or robotic store assistance
+----
+
+## Semantic Description of Explainable Machine Learning Workflows for Improving Trust
+
+https://www.researchgate.net/publication/356271516_Semantic_Description_of_Explainable_Machine_Learning_Workflows_for_Improving_Trust
+
+Explainable Machine Learning comprises methods and techniques that enable users to
+better understand the machine learning functioning and results. This work proposes an ontology
+that represents explainable machine learning experiments, allowing data scientists and developers to
+have a holistic view, a better understanding of the explainable machine learning process, and to build
+trust. We developed the ontology by reusing an existing domain-specific ontology (ML-SCHEMA)
+and grounding it in the Unified Foundational Ontology (UFO), aiming at achieving interoperability.
+The proposed ontology is structured in three modules: (1) the general module, (2) the specific module,
+and (3) the explanation module. The ontology was evaluated using a case study in the scenario of the
+COVID-19 pandemic using healthcare data from patients, which are sensitive data. In the case study,
+we trained a Support Vector Machine to predict mortality of patients infected with COVID-19 and
+applied existing explanation methods to generate explanations from the trained model. Based on the
+case study, we populated the ontology and queried it to ensure that it fulfills its intended purpose
+and to demonstrate its suitability.
+----
 ## Why Not? Explaining Missing Entailments with Evee
 https://research.vu.nl/en/publications/why-not-explaining-missing-entailments-with-evee
 
