@@ -5,7 +5,7 @@ Understanding logical entailments derived by a description logic reasoner is not
 
 ----
 
-Using the EquivalentTo axiom to actually infer equivalent classes using Protege
+* Using the EquivalentTo axiom to actually infer equivalent classes using Protege
 
 
 ## Towards Self-Explaining Digital Systems: A Design Methodology for the Next Generation
