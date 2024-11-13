@@ -16,6 +16,7 @@ online stores, stationary retail digitization demands for an integration of vari
 data like location information, product information, or semantic information in
 order to offer services such as customer shopping assistance, product placement
 recommendations, or robotic store assistance
+
 ----
 
 ## Semantic Description of Explainable Machine Learning Workflows for Improving Trust
