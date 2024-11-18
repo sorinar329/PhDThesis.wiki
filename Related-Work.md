@@ -65,3 +65,54 @@ framework for self-explaining systems, discuss how to achieve
 completeness, and consider implementation aspects.
 
 ----
+
+## Explainable Activity Recognition for Smart Home Systems
+https://dl.acm.org/doi/pdf/10.1145/3561533
+
+Smart home environments are designed to provide services that help improve the quality of life for the oc-
+cupant via a variety of sensors and actuators installed throughout the space. Many automated actions taken
+by a smart home are governed by the output of an underlying activity recognition system. However, activ-
+ity recognition systems may not be perfectly accurate, and therefore inconsistencies in smart home opera-
+tions can lead users reliant on smart home predictions to wonder “Why did the smart home do that?” In
+this work, we build on insights from Explainable Artificial Intelligence (XAI) techniques and introduce an
+explainable activity recognition framework in which we leverage leading XAI methods (Local Interpretable
+Model-agnostic Explanations, SHapley Additive exPlanations (SHAP), Anchors) to generate natural language
+explanations that explain what about an activity led to the given classification.
+
+----
+
+## State2Explanation: concept-based explanations to benefit agent learning and user understanding
+https://dl.acm.org/doi/10.5555/3666122.3669057
+
+As more non-AI experts use complex AI systems for daily tasks, there has been an increasing effort to develop methods that produce explanations of AI decision making that are understandable by non-AI experts. Towards this effort, leveraging higher-level concepts and producing concept-based explanations have become a popular method. Most concept-based explanations have been developed for classification techniques, and we posit that the few existing methods for sequential decision making are limited in scope. In this work, we first contribute a desiderata for defining "concepts" in sequential decision making settings. Additionally, inspired by the Protégé Effect which states explaining knowledge often reinforces one's self-learning, we explore how concept-based explanations of an RL agent's decision making can in turn improve the agent's learning rate, as well as improve end-user understanding of the agent's decision making. To this end, we contribute a unified framework, State2Explanation (S2E), that involves learning a joint embedding model between state-action pairs and concept-based explanations, and leveraging such learned model to both (1) inform reward shaping during an agent's training, and (2) provide explanations to end-users at deployment for improved task performance. Our experimental validations, in Connect 4 and Lunar Lander, demonstrate the success of S2E in providing a dual-benefit, successfully informing reward shaping and improving agent learning rate, as well as significantly improving end user task performance at deployment time.
+
+----
+
+## Explainable AI for Robot Failures: Generating Explanations that
+Improve User Assistance in Fault Recovery
+
+https://dl.acm.org/doi/pdf/10.1145/3434073.3444657
+
+With the growing capabilities of intelligent systems, the integration
+of robots in our everyday life is increasing. However, when interact-
+ing in such complex human environments, the occasional failure of
+robotic systems is inevitable. The feld of explainable AI has sought
+to make complex-decision making systems more interpretable but
+most existing techniques target domain experts. On the contrary,
+in many failure cases, robots will require recovery assistance from
+non-expert users. In this work, we introduce a new type of explana-
+tion, E𝐀𝐀𝐀 , that explains the cause of an unexpected failure during
+an agent’s plan execution to non-experts. In order for E𝐀𝐀𝐀 to be
+meaningful, we investigate what types of information within a set
+of hand-scripted explanations are most helpful to non-experts for
+failure and solution identifcation. Additionally, we investigate how
+such explanations can be autonomously generated, extending an ex-
+isting encoder-decoder model, and generalized across environments.
+We investigate such questions in the context of a robot performing
+a pick-and-place manipulation task in the home environment. Our
+results show that explanations capturing the context of a failure and
+history of past actions, are the most efective for failure and solution
+identifcation among non-experts. Furthermore, through a second
+user evaluation, we verify that our model-generated explanations
+can generalize to an unseen ofce environment, and are just as
+efective as the hand-scripted explanations.
